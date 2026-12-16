@@ -1,0 +1,5 @@
+# Von Claude Code erzeugte Typen
+.claude-plugin/types/
+plugins/tresor/tsconfig.json
+node_modules/
+*.log

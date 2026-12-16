@@ -1,0 +1,14 @@
+{
+  "name": "oneautumnsheath",
+  "description": "Claude Code plugins by OneAutumnSheath",
+  "owner": {
+    "name": "Peter Stritzke"
+  },
+  "plugins": [
+    {
+      "name": "tresor",
+      "source": "./plugins/tresor",
+      "description": "Store secrets in a panel and let Claude use them without the value ever being in the chat. | Secrets im Panel hinterlegen und von Claude nutzen lassen, ohne dass der Wert im Chat steht."
+    }
+  ]
+}

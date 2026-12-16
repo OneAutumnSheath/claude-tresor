@@ -1,0 +1,44 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Windows, os: windows-latest, expect: dpapi }
+          - { name: macOS, os: macos-latest, expect: keychain }
+          - { name: Linux ohne Schlüsselspeicher, os: ubuntu-latest, expect: file }
+          - { name: Linux mit GNOME-Schlüsselbund, os: ubuntu-latest, expect: keyring }
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env:
+      TRESOR_EXPECT: ${{ matrix.expect }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: plugins/tresor
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Server
+        if: matrix.expect != 'keyring'
+        run: node tests/server.mjs
+      - name: Server mit Schlüsselbund
+        if: matrix.expect == 'keyring'
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq libsecret-tools gnome-keyring
+          dbus-run-session -- bash -c 'echo -n test | gnome-keyring-daemon --unlock --components=secrets >/dev/null && node tests/server.mjs'
+      - name: Panels
+        run: |
+          npm install -g @anthropic-ai/claude-code@2.1.348
+          claude plugin validate .
+          claude plugin test .
