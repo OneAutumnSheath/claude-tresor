@@ -32,6 +32,10 @@ Oder in VS Code `/plugins` eingeben, unter Marketplaces `OneAutumnSheath/claude-
 
 Danach VS Code neu laden (`Strg+Umschalt+P`, unter macOS `Cmd+Umschalt+P`, "Developer: Reload Window") und die Desktop-App neu starten. Beide nutzen dieselbe Installation.
 
+### "Plugin couldn't be added" oder "failed to load"?
+
+Meist ist Claude zu alt. Im Terminal `claude update` ausführen, die VS-Code-Erweiterung und die Desktop-App aktualisieren, alles neu starten und noch einmal installieren. Tresor braucht Claude Code 2.1.348 oder neuer, `claude --version` zeigt deine Version.
+
 ## Aktualisieren
 
 ```
