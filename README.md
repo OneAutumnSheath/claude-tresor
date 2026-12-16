@@ -11,7 +11,7 @@ Many tasks need a password, an API token or an SSH key. Paste it into the chat a
 
 Works in Claude Code for VS Code and in the Claude desktop app (Code tab). The panels and messages are in German.
 
-**Requirements:** Windows, macOS or Linux, Claude Code 2.1.348 or later, Node.js on the PATH. On Windows, Bash commands also need Git for Windows. On Linux, install `secret-tool` (package `libsecret-tools` on Debian and Ubuntu) so that the key goes into your keyring.
+**Requirements:** Windows, macOS or Linux, Claude Code 2.1.345 or later, Node.js on the PATH. On Windows, Bash commands also need Git for Windows. On Linux, install `secret-tool` (package `libsecret-tools` on Debian and Ubuntu) so that the key goes into your keyring.
 
 ## Install
 
@@ -34,7 +34,7 @@ Then reload VS Code (`Ctrl+Shift+P`, on macOS `Cmd+Shift+P`, "Developer: Reload 
 
 ### "Plugin couldn't be added" or "failed to load"?
 
-Claude is usually too old. Run `claude update` in a terminal, update the VS Code extension and the desktop app, restart everything and install again. Tresor needs Claude Code 2.1.348 or later; `claude --version` shows yours.
+Claude is usually too old. Run `claude update` in a terminal, update the VS Code extension and the desktop app, restart everything and install again. Tresor needs Claude Code 2.1.345 or later; `claude --version` shows yours. The desktop app ships its own Claude Code version, so `claude update` does not change it: update the app itself.
 
 ## Update
 

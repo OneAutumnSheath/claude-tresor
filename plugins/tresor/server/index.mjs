@@ -6,7 +6,7 @@ import { decrypt } from './crypto.mjs';
 import { makeRedactor } from './redact.mjs';
 import { DEFAULT_SHELL, run } from './run.mjs';
 
-const VERSION = '0.3.1';
+const VERSION = '0.3.2';
 const MAX_OUTPUT = 30000;
 const MAX_COMMAND = 8000;
 // Claude fragt damit vor jedem Aufruf nach, auch im Auto-Modus und trotz Freigaberegeln.

@@ -11,7 +11,7 @@ Claude braucht für viele Aufgaben ein Passwort, einen API-Token oder einen SSH-
 
 Läuft in Claude Code für VS Code und in der Claude-Desktop-App (Code-Tab).
 
-**Voraussetzungen:** Windows, macOS oder Linux, Claude Code 2.1.348 oder neuer, Node.js im PATH. Unter Windows für Bash-Befehle zusätzlich Git for Windows. Unter Linux `secret-tool` installieren (Paket `libsecret-tools` bei Debian und Ubuntu), damit der Schlüssel in den Schlüsselbund kommt.
+**Voraussetzungen:** Windows, macOS oder Linux, Claude Code 2.1.345 oder neuer, Node.js im PATH. Unter Windows für Bash-Befehle zusätzlich Git for Windows. Unter Linux `secret-tool` installieren (Paket `libsecret-tools` bei Debian und Ubuntu), damit der Schlüssel in den Schlüsselbund kommt.
 
 ## Einrichten
 
@@ -34,7 +34,7 @@ Danach VS Code neu laden (`Strg+Umschalt+P`, unter macOS `Cmd+Umschalt+P`, "Deve
 
 ### "Plugin couldn't be added" oder "failed to load"?
 
-Meist ist Claude zu alt. Im Terminal `claude update` ausführen, die VS-Code-Erweiterung und die Desktop-App aktualisieren, alles neu starten und noch einmal installieren. Tresor braucht Claude Code 2.1.348 oder neuer, `claude --version` zeigt deine Version.
+Meist ist Claude zu alt. Im Terminal `claude update` ausführen, die VS-Code-Erweiterung und die Desktop-App aktualisieren, alles neu starten und noch einmal installieren. Tresor braucht Claude Code 2.1.345 oder neuer, `claude --version` zeigt deine Version. Die Desktop-App bringt ihr eigenes Claude Code mit, dort hilft `claude update` nicht: Aktualisiere die App selbst.
 
 ## Aktualisieren
 

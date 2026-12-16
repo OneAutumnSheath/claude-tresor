@@ -1,6 +1,6 @@
 {
   "name": "tresor",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Store secrets in a panel and let Claude use them without the value ever being in the chat. | Secrets im Panel hinterlegen und von Claude nutzen lassen, ohne dass der Wert im Chat steht.",
   "author": {
     "name": "Peter Stritzke"
@@ -8,7 +8,7 @@
   "license": "PolyForm-Noncommercial-1.0.0",
   "repository": "https://github.com/OneAutumnSheath/claude-tresor",
   "engines": {
-    "claude-code": ">=2.1.348"
+    "claude-code": ">=2.1.345"
   },
   "types": "./types/index.d.ts",
   "mcpServers": {
